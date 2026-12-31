@@ -1,0 +1,31 @@
+NEOXAPP — VERSION INSTALLABLE ANDROID + IPHONE
+
+Cette version est une PWA (application web progressive).
+Elle peut être ajoutée à l'écran d'accueil sur Android et iPhone après publication sur une adresse HTTPS.
+
+FICHIERS
+- index.html : page de chargement
+- style.css : design
+- script.js : animation et activation du service worker
+- manifest.webmanifest : informations d'installation et icônes
+- service-worker.js : cache des fichiers pour un accès hors ligne après première visite
+- icons/ : icônes de l'application
+
+PUBLICATION
+1. Décompressez ce dossier.
+2. Envoyez TOUS les fichiers et le dossier icons dans le dépôt GitHub NeoxApp, à la racine.
+3. Activez GitHub Pages dans Settings > Pages > Deploy from a branch > main > /(root), ou publiez le dossier sur Netlify.
+4. Ouvrez l'adresse HTTPS obtenue sur le téléphone.
+
+INSTALLATION ANDROID
+- Ouvrez le lien dans Chrome.
+- Appuyez sur « Installer l'application » ou menu ⋮ > « Ajouter à l'écran d'accueil ».
+
+INSTALLATION IPHONE
+- Ouvrez le lien dans Safari.
+- Appuyez sur Partager (carré avec flèche).
+- Choisissez « Sur l'écran d'accueil », puis « Ajouter ».
+
+IMPORTANT
+Le lien public d'installation n'existe qu'après publication sur GitHub Pages ou Netlify.
+Le pourcentage affiché est une animation de démonstration de 5 secondes, pas une mesure du téléchargement réel.
