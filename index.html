@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#79c9f5">
+  <title>NeoxApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="loading-screen" aria-label="Chargement de NeoxApp">
+    <section class="loader" aria-live="polite">
+      <div class="progress-label">
+        <span>Chargement</span>
+        <strong id="percentage">0%</strong>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Progression du chargement"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressbar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <div class="brand" aria-label="NeoxApp">
+      <span class="brand-orbit"></span>
+      <span class="brand-name">NeoxApp</span>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
